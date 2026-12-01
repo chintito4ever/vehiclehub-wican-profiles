@@ -31,11 +31,11 @@
     },
     {
       "profile_id": "toyota-camry-2020-xse-ice",
-      "title": "Toyota Camry 2020 XSE (ICE) - incomplete draft",
+      "title": "Toyota Camry 2020 XSE (ICE)",
       "make": "Toyota",
       "model": "Camry",
       "powertrain": "ice",
-      "latest": null,
+      "latest": "1.0.0",
       "versions": [
         {
           "version": "0.1.0-draft.1",
@@ -43,6 +43,13 @@
           "path": "toyota/camry-2020-xse-ice/0.1.0-draft.1.json",
           "sha256": "53747c5012f9a7758880e225080871a816bdd161ae474ee02141a26ef41ce30f",
           "size": 22573
+        },
+        {
+          "version": "1.0.0",
+          "status": "complete",
+          "path": "toyota/camry-2020-xse-ice/1.0.0.json",
+          "sha256": "425ff79c80cc6ebc01e27a95e5fb697d8891e9bb2c52827c5dc476fee6ecbafb",
+          "size": 36695
         }
       ],
       "model_years": [
