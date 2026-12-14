@@ -35,7 +35,7 @@
       "make": "Toyota",
       "model": "Camry",
       "powertrain": "ice",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
         {
           "version": "0.1.0-draft.1",
@@ -50,6 +50,13 @@
           "path": "toyota/camry-2020-xse-ice/1.0.0.json",
           "sha256": "425ff79c80cc6ebc01e27a95e5fb697d8891e9bb2c52827c5dc476fee6ecbafb",
           "size": 36695
+        },
+        {
+          "version": "1.0.1",
+          "status": "complete",
+          "path": "toyota/camry-2020-xse-ice/1.0.1.json",
+          "sha256": "1ff94b96346c55139d8c27c48fcef2342a9a99b09120287900917bd80894a884",
+          "size": 36766
         }
       ],
       "model_years": [

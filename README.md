@@ -13,13 +13,13 @@ MQTT topic bases (the device's own base is written as `{topic_base}`).
 |---|---|---|
 | Honda Accord 2017 EX | 1.1.0 | complete |
 | Toyota Prius Gen 2 (NHW20) | 1.5.0 | complete |
-| Toyota Camry 2020 XSE (ICE) | 1.0.0 | complete |
+| Toyota Camry 2020 XSE (ICE) | 1.0.1 | complete |
 
-Camry 1.0.0 carries a test signal, `ac_ambient_air_temp_test_c` (Body group, request 2122),
-that has not been verified on the car and is not mapped by VehicleHub. Its request and
-scaling come from the OBDb Toyota-Camry signal set
-(GitHub `OBDb/Toyota-Camry`, CC BY-SA 4.0); the repository licence does not replace those terms. The earlier
-0.1.0-draft.1 stays listed and cannot be installed.
+Camry 1.0.1 publishes the outdoor temperature (Body group, request 2122) as
+`ambient_air_temp_c`; 1.0.0 published the same reading under a test name that VehicleHub
+does not map. Its request and scaling come from the OBDb Toyota-Camry signal set
+(GitHub `OBDb/Toyota-Camry`, CC BY-SA 4.0); the repository licence does not replace those
+terms. The earlier 0.1.0-draft.1 stays listed and cannot be installed.
 
 ## Layout
 
